@@ -26,7 +26,7 @@ Have you ever been unsure about your next semester of ECSE courses? ClassChamp i
 
 ## SprintA
 
-# Week 1
+### Week 1
 - [UML Class Diagram](https://github.com/Emilien-T/CourseChamp/wiki/UML-Class-Diagram)
 - [Backend Setup](https://github.com/Emilien-T/CourseChamp/wiki/Backend-Setup)
 - [Frontend Setup](https://github.com/Emilien-T/CourseChamp/wiki/Front-End-Setup)

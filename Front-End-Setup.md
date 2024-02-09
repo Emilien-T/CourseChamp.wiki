@@ -1,7 +1,7 @@
 ## Spring 
 
 ## Vue.js
-# Build Setup
+### Build Setup
 
 **install dependencies**
 npm install

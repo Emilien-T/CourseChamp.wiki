@@ -25,5 +25,5 @@ Have you ever been unsure about your next semester of ECSE courses? ClassChamp i
 ##SprintA
 
 #Week 1
-- [UML Class Diagram]()
-- []()
+- [UML Class Diagram](https://github.com/Emilien-T/CourseChamp/wiki/UML-Class-Diagram)
+- [Frontend Set Up]

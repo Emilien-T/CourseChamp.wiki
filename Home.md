@@ -21,10 +21,12 @@ Have you ever been unsure about your next semester of ECSE courses? ClassChamp i
 | Sofia Velasquez Sierra      | Computer Engineering      | [sofiavelasquezsierra](https://github.com/sofiavelasquezsierra) | 
 
 
+## Meeting Minutes
 
-##SprintA
 
-#Week 1
+## SprintA
+
+# Week 1
 - [UML Class Diagram](https://github.com/Emilien-T/CourseChamp/wiki/UML-Class-Diagram)
 - [Backend Setup](https://github.com/Emilien-T/CourseChamp/wiki/Backend-Setup)
 - [Frontend Setup](https://github.com/Emilien-T/CourseChamp/wiki/Front-End-Setup)

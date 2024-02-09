@@ -26,4 +26,7 @@ Have you ever been unsure about your next semester of ECSE courses? ClassChamp i
 
 #Week 1
 - [UML Class Diagram](https://github.com/Emilien-T/CourseChamp/wiki/UML-Class-Diagram)
-- [Frontend Set Up]
+- [Backend Setup](https://github.com/Emilien-T/CourseChamp/wiki/Backend-Setup)
+- [Frontend Setup](https://github.com/Emilien-T/CourseChamp/wiki/Front-End-Setup)
+- [Test Plan Report](https://github.com/Emilien-T/CourseChamp/wiki/Test-Plan-Report)
+

@@ -11,7 +11,7 @@ Have you ever been unsure about your next semester of ECSE courses? ClassChamp i
 |-----------------------------|---------------------------|------------------------------------------------------|
 | Aissa, Walid                | Computer Engineering      | [Walid_Aissa](https://github.com/WalidAissa)         | 
 | Al Sabbagh, Karim           | Mechanical Engineering    |                                                      |
-| Boyd, Evan                  | Software Engineering      |                                                      |
+| Boyd, Evan                  | Software Engineering      |  https://github.com/evanboyd31                                                   |
 | Bretones, Marc              | Computer Engineering      |                                                      | 
 | Bridi, Karl                 | Software Engineering      |                                                      |
 | Corbier, Adam               | Computer Engineering      | [Ad2Am2](https://github.com/Ad2Am2)                  |  

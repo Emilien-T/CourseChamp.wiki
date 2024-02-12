@@ -1,6 +1,6 @@
 ## PostgreSQL database
 Updates to domain model (made unidirectional associations for many to one, remove compositions and use OnDeleteAction.CASCADE annotation instead):
-![image](https://github.com/Emilien-T/CourseChamp/assets/97850880/6a6f21e4-0baf-4d58-b381-6e8b35b3e10d)
+![image](https://github.com/Emilien-T/CourseChamp/assets/64062554/0434516d-7e7c-45aa-85bb-d0bbfd8df629)
 
 
 List of PostgreSQL tables generated from Hibernate Annotations:

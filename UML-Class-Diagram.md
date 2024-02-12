@@ -3,27 +3,40 @@
 
 <hr>
 Classes and Their Functions
+<br>
+<br>
 Account: This class stores user account information. It has attributes for email, username, and password. An assumption here is that each account will be uniquely identified by their email or username, ensuring that there is no duplication.
 </h2>
 <br>
+<br>
 Admin: Inherits from the Account class. This class likely has administrative privileges for the system, such as managing content and user accounts.
+<br>
 <br>
 Student: A subclass of Account, which means every student has an account. The major attribute is associated with a Major class (not shown in the diagram), which likely includes specific information about the student's field of study.
 <br>
+<br>
 Course: Contains information about each course, such as department, courseCode, name, description, and syllabus. The class is related to Corequisite and Prerequisite which are self-associations indicating the courses that must or can be taken together with or before this course, respectively.
+<br>
 <br>
 CourseOffering: Represents specific instances of a course, meaning a particular semester offering. It has an id and semester.
 <br>
+<br>
 Professor: Stores information about professors with id and name. It's related to CourseOffering, indicating that professors teach specific course offerings.
+<br>
 <br>
 Review: Holds student reviews for courses with a rating and text. It's linked to a Vote and Tag class, suggesting that reviews can be voted on and tagged for categorization.
 <br>
+<br>
 Vote: Attached to Review, it likely allows students to vote on the helpfulness of a review. It contains an id and a type indicating the nature of the vote, which could be upvote or downvote, hence the boolean type assumed for it.
-
+<br>
+<br>
 Tag: Related to Review, this class appears to be used for tagging reviews with certain keywords or categories, with each Tag having an id and description.
-
+<br>
+<br>
 TagType: This class is possibly meant to define different types of tags (like 'difficulty', 'tutorial helpfulness', etc.). It has a one-to-many relationship with Tag, indicating that each Tag belongs to one TagType.
+<br>
 <hr>
+<br>
 ## Enumerations
 
 

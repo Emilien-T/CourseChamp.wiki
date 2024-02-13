@@ -2,7 +2,7 @@
 ![image](https://github.com/Emilien-T/CourseChamp/assets/64062554/0434516d-7e7c-45aa-85bb-d0bbfd8df629)
 
 ## Classes and Their Functions
-Account: This class stores user account information. It has attributes for email, username, and password. An assumption here is that each account will be uniquely identified by their email or username, ensuring that there is no duplication.
+Account: This class stores user account information. It has attributes for email, username, and password.
 <br>
 Admin: Inherits from the Account class. This class has administrative privileges for the system, such as managing content and user accounts.
 <br>
@@ -19,13 +19,13 @@ CourseOffering: Represents specific instances of a course, meaning a particular 
 Professor: Stores information about professors with id and name. It's related to CourseOffering, indicating that professors teach specific course offerings.
 <br>
 <br>
-Review: Holds student reviews for courses with a rating and text. It's linked to a Vote and Tag class, suggesting that reviews can be voted on and tagged for categorization.
+Review: Holds student reviews for courses with a rating and text. It's linked to a Vote and Tag class, since reviews can be voted on and tagged for categorization.
 <br>
 <br>
 Vote: Attached to Review, it allows students to vote on the helpfulness of a review. It contains an id and a type indicating the nature of the vote, which could be upvote or downvote, hence the boolean type assumed for it.
 <br>
 <br>
-Tag: Related to Review, this class appears to be used for tagging reviews with certain keywords or categories, with each Tag having an id and description.
+Tag: Related to Review, this class is used for tagging reviews with certain keywords or categories, with each Tag having an id and description.
 <hr>
 
 ## Enumerations

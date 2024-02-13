@@ -30,6 +30,8 @@ Tag: Related to Review, this class appears to be used for tagging reviews with c
 
 ## Enumerations
 TagType: This enumeration defines different types of tags (like 'Bird Course', 'Course from Hell', etc.)
+<br>
+<br>
 Major : This enumeration indicates whether the student is in Electrical, Computer, or Software engineering.
 
 ## Assumptions and Justifications 

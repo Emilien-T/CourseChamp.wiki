@@ -3,7 +3,7 @@
 
 ## Classes and Their Functions
 Account: This class stores user account information. It has attributes for email, username, and password. An assumption here is that each account will be uniquely identified by their email or username, ensuring that there is no duplication.
-</h2>
+
 <br>
 <br>
 Admin: Inherits from the Account class. This class has administrative privileges for the system, such as managing content and user accounts.

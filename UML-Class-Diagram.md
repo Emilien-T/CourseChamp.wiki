@@ -2,8 +2,6 @@
 ![image](https://github.com/Emilien-T/CourseChamp/assets/64062554/0434516d-7e7c-45aa-85bb-d0bbfd8df629)
 
 ## Classes and Their Functions
-<br>
-<br>
 Account: This class stores user account information. It has attributes for email, username, and password. An assumption here is that each account will be uniquely identified by their email or username, ensuring that there is no duplication.
 </h2>
 <br>

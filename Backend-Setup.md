@@ -1,4 +1,4 @@
-PostgreSQL Database
+## PostgreSQL Database
 
 List of PostgreSQL tables generated from Hibernate Annotations:
 

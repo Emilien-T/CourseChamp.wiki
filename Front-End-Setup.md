@@ -1,8 +1,47 @@
 ## Spring 
 
 The framework chosen for this project was Spring. In order to initialize it, we used the website https://start.spring.io/. We decided to use Gradle as a build tool, and added dependencies for web, data-jpa, and postgresql.
-After generating the .zip file from the website, we obtained the initial hierarchy of the project. 
+After generating the .zip file from the website, we obtained the initial hierarchy of the project, as follows:
 
+```
+.
+├── build.gradle
+├── gradle
+│   └── wrapper
+│       ├── gradle-wrapper.jar
+│       └── gradle-wrapper.properties
+├── gradlew
+├── gradlew.bat
+├── settings.gradle
+└── src
+    ├── main
+    │   ├── java
+    │   │   └── ca
+    │   │       └── mcgill
+    │   │           └── ecse428
+    │   │               └── CourseChamp
+    │   │                   ├── CourseChampApplication.java
+    │   │                   └── model
+    │   │                       ├── Account.java
+    │   │                       ├── Admin.java
+    │   │                       ├── Course.java
+    │   │                       ├── CourseOffering.java
+    │   │                       ├── Professor.java
+    │   │                       ├── Review.java
+    │   │                       ├── Student.java
+    │   │                       ├── Tag.java
+    │   │                       ├── Vote.java
+    │   │                       └── model.ump
+    │   └── resources
+    │       └── application.properties
+    └── test
+        └── java
+            └── ca
+                └── mcgill
+                    └── ecse428
+                        └── CourseChamp
+                            └── CourseChampApplicationTests.java 
+```
 
 ## Vue.js
 

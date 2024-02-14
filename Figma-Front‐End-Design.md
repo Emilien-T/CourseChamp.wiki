@@ -60,20 +60,20 @@ These screens illustrate the account creation and login process. The design is c
 
 This screen illustrates the course addition process, admins will be urged to fill in the required course info before it is added onto the website.
 
-### 2. Course Ratings and Reviews
+### 3. Course Ratings and Reviews
 
 ![3](https://github.com/Emilien-T/CourseChamp/assets/125670903/33c1e652-e22a-4944-9228-6a3054590801)
 ![5](https://github.com/Emilien-T/CourseChamp/assets/125670903/bedf6105-93e9-4738-8196-5e8359fd4da7)
 
 Here, we showcase the interface for course ratings and writing reviews. The layout is user-friendly, allowing for easy submission of feedback.
 
-### 3. Course Search
+### 4. Course Search
 
 ![4](https://github.com/Emilien-T/CourseChamp/assets/125670903/5011fff5-581e-4cfb-aa0c-c58f82907005)
 
 The course search interface is designed to be intuitive, with a prominent search bar and navigational cues for a seamless user experience.
 
-### 4. Course Details
+### 5. Course Details
 
 ![6](https://github.com/Emilien-T/CourseChamp/assets/125670903/7d984e0b-6130-48db-88f2-99dd54b2069a)
 

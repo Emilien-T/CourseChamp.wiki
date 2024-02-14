@@ -1,7 +1,7 @@
 ## Spring 
 
 The framework chosen for this project was Spring. In order to initialize it, we used the website https://start.spring.io/. We decided to use Gradle as a build tool, and added dependencies for web, data-jpa, and postgresql.
-After generating the .zip file from the website, we obtained the initial hierarchy of the project, as follows:
+After generating the .zip file from the website, we obtained the initial hierarchy of the project, which is as follows:
 
 ```
 .

@@ -73,5 +73,6 @@ Each method in this class corresponds to a specific step in a Cucumber feature f
 
 ![image](https://github.com/Emilien-T/CourseChamp/assets/125670903/80579a13-aeae-4d60-b6ce-df652783b6d3)
 
+In CourseChamp's current development phase, we're embracing a test-driven development (TDD) approach, which has predictably led to a phase where numerous tests are failing at the assertion stage. This is a deliberate aspect of our process. Our tests are crafted to predict the final, accurate outcomes, even though the actual functionalities of the system are still in the works. These assertion failures are not signs of problems but rather an integral part of the TDD methodology. They act as indicators for our development team to either implement new features or refine existing ones. As the development progresses and system components are built out, we expect these tests to start passing incrementally, eventually aligning with our initial expectations. This stage of failing tests, is an essential and planned aspect of our journey. As evidenced by the linked image which shows the tests successfully building and failing precisely where expected – at the assertion stage.
 
 

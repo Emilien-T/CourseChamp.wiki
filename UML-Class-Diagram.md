@@ -16,11 +16,13 @@
 | **TagType** | Represents categories or keywords for tagging reviews. | id: int, <br> description: String | Categorizes `Tag` |
 
 
+## Enumerations
 
 | Enumeration | Description | Values |
 | ----------- | ----------- | ------ |
 | **Major** | Indicates the field of engineering a student is specializing in. | Electrical, Computer, Software |
 
+## Assumptions and Justifications 
 
 | Assumption Category | Assumption | Justification |
 | ------------------- | ---------- | ------------- |

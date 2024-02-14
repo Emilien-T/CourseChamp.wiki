@@ -48,7 +48,7 @@ These colors are meant to be used consistently across all screens to maintain a 
 ## Mock-up Breakdown
 
 
-### 1. Account Creation and Login
+### 1. Create User Account and Login to Existing User Account
 
 ![1](https://github.com/Emilien-T/CourseChamp/assets/125670903/2afdd329-d459-4c11-a1ac-d807c1936b1c)
 ![2](https://github.com/Emilien-T/CourseChamp/assets/125670903/8fadbeee-898d-4c68-a045-d3b8cf7c32ad)
@@ -60,7 +60,7 @@ These screens illustrate the account creation and login process. The design is c
 
 This screen illustrates the course addition process, admins will be urged to fill in the required course info before it is added onto the website.
 
-### 3. Course Ratings and Reviews
+### 3. View Reviews and Create a review
 
 ![3](https://github.com/Emilien-T/CourseChamp/assets/125670903/33c1e652-e22a-4944-9228-6a3054590801)
 ![5](https://github.com/Emilien-T/CourseChamp/assets/125670903/bedf6105-93e9-4738-8196-5e8359fd4da7)

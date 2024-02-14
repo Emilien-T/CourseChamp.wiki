@@ -25,12 +25,8 @@ The blue and gray tones were tested for their calm and reliable connotations, of
 
 Experimentation with a vibrant purple was aimed at infusing energy and creativity into the design. Although visually striking, this palette risked trivializing the platform's educational purpose. It was important that the color scheme did not detract from the perceived value of the content we offer.
 
-## Conclusion
 
-The exploration of these color schemes was a vital part of our design process. It highlighted the importance of color in user perception and platform usability. Each reviewed option brought us closer to understanding what CourseChamp required — a palette that not only captures attention but also complements the learning experience. Our final selection is a testament to our dedication to creating an environment that is both welcoming and conducive to education.
-
-
-## Color Palette
+## Final Color Palette
 
 Our app's design employs a specific color palette that has been chosen to create a visually harmonious user interface. Here are the colors used in our mock-ups:
 

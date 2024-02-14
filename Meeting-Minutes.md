@@ -43,7 +43,7 @@ Location: Discord <br/>
 Attendees: Adam, Bilar, Emilien, Emma, Evan, Karim, Karl, Marc, Sofia, Walid <br/>
 Link: https://docs.google.com/document/d/1M2t2mzZBMbeLAw5vEFUg6h8rblrW-euFVXSylJ-ecjQ/edit?usp=drive_link <br/>
 
-## Meeting 06
+## Meeting Minutes 06
 Feb 11, 2024 <br/>
 4:30pm <br/>
 Location: Discord <br/>

@@ -1,6 +1,6 @@
 ## Gherkin Acceptance Tests
 
-**Testing Instrucitons:** 
+**Testing Instructions:** 
 
 
 ## Java Test Files

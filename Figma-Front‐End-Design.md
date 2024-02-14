@@ -55,6 +55,11 @@ These colors are meant to be used consistently across all screens to maintain a 
 
 These screens illustrate the account creation and login process. The design is clean and straightforward, making it easy for users to navigate.
 
+### 2. Add A Course 
+![CourseChamp](https://github.com/Emilien-T/CourseChamp/assets/125670903/1eda9203-f26b-42cf-8273-0091b15b1f30)
+
+This screen illustrates the course addition process, admins will be urged to fill in the required course info before it is added onto the website.
+
 ### 2. Course Ratings and Reviews
 
 ![3](https://github.com/Emilien-T/CourseChamp/assets/125670903/33c1e652-e22a-4944-9228-6a3054590801)

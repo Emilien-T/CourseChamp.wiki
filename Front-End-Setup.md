@@ -1,6 +1,32 @@
 ## Spring 
 
+The framework chosen for this project was Spring. In order to initialize it, we used the website https://start.spring.io/. We decided to use Gradle as a build tool, and added dependencies for web, data-jpa, and postgresql.
+After generating the .zip file from the website, we obtained the initial hierarchy of the project. 
+
+
 ## Vue.js
+
+For this project, we have opted for Vue.js as a tool to build the user interface, because we all had some experience with it.
+
+### Initial setup 
+
+In order to use Vue.js, we first must ensure npm and node.js are successfully installed by running the following commands:
+
+```
+$ node -v
+v10.21.0 (or higher)
+$ npm -v
+6.14.4 (or higher)
+```
+
+We then install the CLI for Vue and the init add-on using the following commands:
+```
+npm install -g @vue/cli
+npm install -g @vue/cli-init
+```
+
+To initialize the project, we rant the command ```vue init bootstrap-vue/webpack```
+
 ### Build Setup
 
 **install dependencies**

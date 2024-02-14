@@ -17,15 +17,13 @@
 
 
 
+| Enumeration | Description | Values |
+| ----------- | ----------- | ------ |
+| **Major** | Indicates the field of engineering a student is specializing in. | Electrical, Computer, Software |
 
-## Enumerations
-Major : This enumeration indicates whether the student is in Electrical, Computer, or Software engineering.
 
-## Assumptions and Justifications 
-Each account will be uniquely identified by their email or username, ensuring that there is no duplication.
-<br>
-<br>
-Moderation Assumption: Given the existence of an Admin class, it's assumed that the content (reviews, tags, etc.) will be moderated to maintain the quality and reliability of the information provided.
-<br>
-<br>
-Security Assumption: Passwords are included in the Account class but in a real-world application, they would be encrypted, and potentially not even directly stored in the database (instead, a hash would be stored).
+| Assumption Category | Assumption | Justification |
+| ------------------- | ---------- | ------------- |
+| Unique Identification | Each account is uniquely identified by their email or username. | Ensures no duplication of accounts and allows for precise identification of users. |
+| Moderation | The content will be moderated by admins. | Maintains the quality and reliability of information provided in reviews and tags. |
+| Security | Passwords are included in the Account class. | In practice, passwords would be encrypted and stored as hashes to enhance security. |

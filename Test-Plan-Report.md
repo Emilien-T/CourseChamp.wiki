@@ -5,4 +5,4 @@
 
 ## Java Test Files
 
-**Testing Instrucitons:** 
+**Testing Instructions:** 

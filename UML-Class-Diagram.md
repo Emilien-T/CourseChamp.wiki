@@ -2,17 +2,19 @@
 ![image](https://github.com/Emilien-T/CourseChamp/assets/64062554/0434516d-7e7c-45aa-85bb-d0bbfd8df629)
 
 ## Classes and Their Functions
-| Class | Description |
-| ----- | ----------- |
-| **Account** | Stores user account information with attributes for email, username, and password. |
-| **Admin** | Inherits from the Account class. Admins have administrative privileges, such as managing content and user accounts. |
-| **Student** | A subclass of Account, representing students. Each student has an account and is associated with a Major enumeration. |
-| **Course** | Contains information about courses, including department, courseCode, name, description, and syllabus. Linked to Corequisite and Prerequisite for course dependencies. |
-| **CourseOffering** | Represents specific instances of a course in a particular semester (e.g., ECSE 324 Fall 2023). Includes id and semester. |
-| **Professor** | Stores information about professors, including id and name. Linked to CourseOffering to indicate teaching assignments. |
-| **Review** | Holds student reviews for courses, including a rating and text. Linked to Vote and Tag classes for voting and categorization. |
-| **Vote** | Attached to Review, allowing students to vote on review helpfulness. Contains an id and a boolean type indicating upvote or downvote. |
-| **Tag** | Related to Review, used for tagging reviews with keywords or categories. Each Tag has an id and description. |
+| Class | Description | Attributes | Relationships |
+| ----- | ----------- | ---------- | ------------- |
+| **Account** | Stores user account information. | email: String, <br> username: String, <br> password: String | Inherits to `Admin`, `Student` |
+| **Admin** | Inherits from the Account class. Has administrative privileges. | Inherits Account attributes | - |
+| **Student** | A subclass of Account, representing students with an account. | major: Major | Inherits from `Account` |
+| **Course** | Contains course details. | department: String, <br> courseCode: int, <br> name: String, <br> description: String, <br> syllabus: String | Linked to `Corequisite`, `Prerequisite`, `CourseOffering` |
+| **CourseOffering** | Represents specific semester offerings of a course. | id: int, <br> semester: String | Linked to `Professor`, `Course` |
+| **Professor** | Stores information about professors. | id: int, <br> name: String | Teaches `CourseOffering` |
+| **Review** | Holds student reviews for courses. | id: int, <br> rating: int, <br> text: String | Linked to `Vote`, `Tag` |
+| **Vote** | Allows students to vote on reviews. | id: int, <br> type: boolean | Attached to `Review` |
+| **Tag** | Used for tagging reviews. | id: int | Linked to `Review` |
+| **TagType** | Represents categories or keywords for tagging reviews. | id: int, <br> description: String | Categorizes `Tag` |
+
 
 
 ## Enumerations

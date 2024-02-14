@@ -1,6 +1,3 @@
-## Gherkin Acceptance Tests
-
-**Testing Instructions:** 
 ## Step Definitions
 
 ### Create Course Step Definition

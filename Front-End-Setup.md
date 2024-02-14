@@ -25,7 +25,7 @@ npm install -g @vue/cli
 npm install -g @vue/cli-init
 ```
 
-To initialize the project, we rant the command ```vue init bootstrap-vue/webpack```
+To initialize the project, we ran the command ```vue init bootstrap-vue/webpack```
 
 ### Build Setup
 

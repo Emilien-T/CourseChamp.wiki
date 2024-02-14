@@ -67,7 +67,7 @@ This screen illustrates the course addition process, admins will be urged to fil
 
 Here, we showcase the interface for course ratings and writing reviews. The layout is user-friendly, allowing for easy submission of feedback.
 
-### 4. Course Search
+### 4. Search for a Course with Search Options
 
 ![4](https://github.com/Emilien-T/CourseChamp/assets/125670903/5011fff5-581e-4cfb-aa0c-c58f82907005)
 
@@ -79,12 +79,12 @@ The course search interface is designed to be intuitive, with a prominent search
 
 This mock-up provides a detailed view of a course, including an overview and a section for ratings, reinforcing the need for clear and informative course descriptions.
 
-### 6. Edit a Course and Delete a Course
+### 6. Update a Course's Information and Delete a Course
 ![7](https://github.com/Emilien-T/CourseChamp/assets/125670903/da379352-da3e-447c-b6bb-2a3e532ed575)
 
 This mock-up shows how we are planning to integrate the course editing feature, as seen in the mock-up above we want the user to be able to see what they have already written and simply modify it. It also allows admin users to delete a course which is useful in instances where it was created by mistake or the course is no longer offered at McGill.
 
-### 7. Delete a Review and Add a Tag
+### 7. Delete a Review and Add a Tag on a Review
 ![CourseChamp(3)](https://github.com/Emilien-T/CourseChamp/assets/125670903/4d7bf7a9-df8a-473b-925f-0bece22e0853)
 
 This section of the app gives users the flexibility to manage their reviews with ease. The interface, as shown in the mock-up, is designed with clarity in mind. Users can effortlessly delete any reviews they’ve written if they change their minds or find them no longer relevant. Adding tags is just as straightforward, allowing users to organize their feedback and make it more searchable for others. These features are all about enhancing the user experience by making review management intuitive and hassle-free.

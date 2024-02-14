@@ -79,6 +79,11 @@ The course search interface is designed to be intuitive, with a prominent search
 
 This mock-up provides a detailed view of a course, including an overview and a section for ratings, reinforcing the need for clear and informative course descriptions.
 
+### 6. Edit a Course 
+![CourseChamp(2)](https://github.com/Emilien-T/CourseChamp/assets/125670903/4dc61353-7c39-42ee-bf9c-b6d589893321)
+
+This mock-up shows how we are planning to integrate the course editing feature, as seen in the mock-up above we want the user to be able to see what they have already written and simply modify it.
+
 ## Design Implementation
 
 The mock-ups serve as a blueprint for the visual elements on our website. They are meant to guide the development process, ensuring that the final product aligns with our vision for the app's look and feel.

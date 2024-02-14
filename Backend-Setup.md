@@ -2,7 +2,7 @@
 
 List of PostgreSQL tables generated from Hibernate Annotations:
 
-![image](https://github.com/Emilien-T/CourseChamp/assets/97850880/d6f99ddd-3896-4cc5-b726-001c0d9c45b1)
+![image](https://github.com/Emilien-T/CourseChamp/assets/97850880/496d6ddf-0f1e-47c3-a886-0305770cf909)
 
 ## ORM
 Created many to many relationships using the following strategy (first picture is in the course offering class and the second is in professor): <br/>

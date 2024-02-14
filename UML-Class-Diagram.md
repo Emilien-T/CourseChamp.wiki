@@ -2,31 +2,18 @@
 ![image](https://github.com/Emilien-T/CourseChamp/assets/64062554/0434516d-7e7c-45aa-85bb-d0bbfd8df629)
 
 ## Classes and Their Functions
-Account: This class stores user account information. It has attributes for email, username, and password.
-<br>
-Admin: Inherits from the Account class. This class has administrative privileges for the system, such as managing content and user accounts.
-<br>
-<br>
-Student: A subclass of Account, which means every student has an account. The major attribute is associated with a Major enumeration.
-<br>
-<br>
-Course: Contains information about each course, such as department, courseCode, name, description, and syllabus. The class is related to Corequisite and Prerequisite which are self-associations indicating the courses that must or can be taken together with or before this course, respectively.
-<br>
-<br>
-CourseOffering: Represents specific instances of a course, meaning a particular semester offering (E.g: ECSE 324 Fall 2023). It has an id and semester.
-<br>
-<br>
-Professor: Stores information about professors with id and name. It's related to CourseOffering, indicating that professors teach specific course offerings.
-<br>
-<br>
-Review: Holds student reviews for courses with a rating and text. It's linked to a Vote and Tag class, since reviews can be voted on and tagged for categorization.
-<br>
-<br>
-Vote: Attached to Review, it allows students to vote on the helpfulness of a review. It contains an id and a type indicating the nature of the vote, which could be upvote or downvote, hence the boolean type assumed for it.
-<br>
-<br>
-Tag: Related to Review, this class is used for tagging reviews with certain keywords or categories, with each Tag having an id and description.
-<hr>
+| Class | Description |
+| ----- | ----------- |
+| **Account** | Stores user account information with attributes for email, username, and password. |
+| **Admin** | Inherits from the Account class. Admins have administrative privileges, such as managing content and user accounts. |
+| **Student** | A subclass of Account, representing students. Each student has an account and is associated with a Major enumeration. |
+| **Course** | Contains information about courses, including department, courseCode, name, description, and syllabus. Linked to Corequisite and Prerequisite for course dependencies. |
+| **CourseOffering** | Represents specific instances of a course in a particular semester (e.g., ECSE 324 Fall 2023). Includes id and semester. |
+| **Professor** | Stores information about professors, including id and name. Linked to CourseOffering to indicate teaching assignments. |
+| **Review** | Holds student reviews for courses, including a rating and text. Linked to Vote and Tag classes for voting and categorization. |
+| **Vote** | Attached to Review, allowing students to vote on review helpfulness. Contains an id and a boolean type indicating upvote or downvote. |
+| **Tag** | Related to Review, used for tagging reviews with keywords or categories. Each Tag has an id and description. |
+
 
 ## Enumerations
 Major : This enumeration indicates whether the student is in Electrical, Computer, or Software engineering.

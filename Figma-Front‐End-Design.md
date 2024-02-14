@@ -3,6 +3,51 @@
 ## Overview
 
 This document provides an overview of the Figma mock-ups created for the CourseChamp web application. The mock-ups represent various parts of the app, detailing not only the visual aesthetics but also the functionality we aim to implement.
+# CourseChamp Color Scheme Review
+
+## Initial Green on Monochrome Scheme
+![image](https://github.com/Emilien-T/CourseChamp/assets/125670903/0b39f70e-8216-43c6-aece-299d6b8c76e8)
+
+We first considered a monochrome palette accented with green, intending to represent growth and vitality. Unfortunately, the shade of green selected gave the mock-up a dated look that conflicted with our vision of a modern and progressive brand. Consequently, we ditched this color scheme to maintain alignment with our innovative image.
+
+## Black and White Contrast Palette
+![image](https://github.com/Emilien-T/CourseChamp/assets/125670903/4f457295-b5d6-4c62-8e6e-bd75555f7bb2)
+
+A stark black and white palette was explored for its timeless elegance and ability to establish a clear visual hierarchy. Despite its classic appeal, this color scheme lacked the warmth and dynamism required for an engaging educational platform. It was essential for our design to be inviting, something the black and white contrast did not fully deliver on.
+
+## Blue and Gray Tones
+![image](https://github.com/Emilien-T/CourseChamp/assets/125670903/bdd7df75-11cb-45de-bd66-40b82bf1a444)
+
+The blue and gray tones were tested for their calm and reliable connotations, often associated with professionalism and trustworthiness. While these colors did convey a sense of stability, they also introduced an unintended solemnity, potentially affecting the user’s mood in a learning context. This insight was crucial in deciding to seek a more balanced and uplifting color scheme.
+
+## Vibrant Purple Option
+![image](https://github.com/Emilien-T/CourseChamp/assets/125670903/bbc40c17-d4a6-47d2-b8b7-4917e12045bf)
+
+Experimentation with a vibrant purple was aimed at infusing energy and creativity into the design. Although visually striking, this palette risked trivializing the platform's educational purpose. It was important that the color scheme did not detract from the perceived value of the content we offer.
+
+## Conclusion
+
+The exploration of these color schemes was a vital part of our design process. It highlighted the importance of color in user perception and platform usability. Each reviewed option brought us closer to understanding what CourseChamp required — a palette that not only captures attention but also complements the learning experience. Our final selection is a testament to our dedication to creating an environment that is both welcoming and conducive to education.
+
+
+## Color Palette
+
+Our app's design employs a specific color palette that has been chosen to create a visually harmonious user interface. Here are the colors used in our mock-ups:
+
+- ![#f7f8f8](https://via.placeholder.com/15/f7f8f8/f7f8f8.png) `#f7f8f8` - Off White: Used for backgrounds and elements where subtlety is needed.
+- ![#476141](https://via.placeholder.com/15/476141/476141.png) `#476141` - Dark Fern: Primary accent color for headers and active elements.
+- ![#989f95](https://via.placeholder.com/15/989f95/989f95.png) `#989f95` - Sage: Secondary accent color for less prominent elements.
+- ![#000000](https://via.placeholder.com/15/000000/000000.png) `#000000` - Black: Used for text and icons for maximum contrast.
+- ![#ffffff](https://via.placeholder.com/15/ffffff/ffffff.png) `#ffffff` - White: Used for text against dark backgrounds and UI cleanliness.
+- ![#2b4826](https://via.placeholder.com/15/2b4826/2b4826.png) `#2b4826` - Bottle Green: Employed for buttons and interactive elements.
+- ![#f9f9f9](https://via.placeholder.com/15/f9f9f9/f9f9f9.png) `#f9f9f9` - Ghost White: Used for hover states and active text fields.
+- ![#2c4827](https://via.placeholder.com/15/2c4827/2c4827.png) `#2c4827` - Japanese Laurel: Utilized for highlighting and focus states.
+- ![#c1c1c2](https://via.placeholder.com/15/c1c1c2/c1c1c2.png) `#c1c1c2` - Silver Chalice: For secondary texts and disabled elements.
+- ![#5e5f5f](https://via.placeholder.com/15/5e5f5f/5e5f5f.png) `#5e5f5f` - Dim Gray: For secondary information and icons.
+- ![#333a33](https://via.placeholder.com/15/333a33/333a33.png) `#333a33` - Dark Charcoal: For text and details requiring less prominence.
+- ![#2e422c](https://via.placeholder.com/15/2e422c/2e422c.png) `#2e422c` - Brunswick Green: Special emphasis in illustrations or graphic elements.
+
+These colors are meant to be used consistently across all screens to maintain a cohesive look throughout the app.
 
 ## Mock-up Breakdown
 

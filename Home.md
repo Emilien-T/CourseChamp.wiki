@@ -21,7 +21,7 @@ Have you ever been unsure about your next semester of ECSE courses? ClassChamp i
 | Sofia Velasquez Sierra      | Computer Engineering      | [sofiavelasquezsierra](https://github.com/sofiavelasquezsierra) | 
 
 
-## Meeting Minutes
+## [Meeting Minutes](https://github.com/Emilien-T/CourseChamp/wiki/Meeting-Minutes)
 
 
 ## SprintA

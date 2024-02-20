@@ -38,8 +38,44 @@
 * insert image
 Description
 
+# Log in to Existing User Account
+## Overview
+**User Story**
+* US016: As a user of CourseChamp, I would like to log in to my account with my credentials, so that I can delete, edit, view, and manage my posts.
 
-## Service Name
+| Task   | Estimated Effort | Effort | Developer |
+|--------|------------------|--------|-----------|
+|Frontend| 3 | 3 | Bilar |
+|Backend | 2 | 2 | Walid |
+|Testing | 2 | 2 | Adam |
+
+### XXX Service Methods
+| Method | Description | Input Parameters | Output | Exception Handling |
+|--------|-------------|------------------|--------|--------------------|
+| `example()` |  | `String firstName`, `String lastName`, etc | 'Something' object with input attributes. | Throws 'XXX' with XXX.BAD_REQUEST if input is invalid. |
+
+### XXX Service Tests 
+| Test | Description  |
+|------|--------------|
+| `testExample()` | Tests xyz |
+
+## Frontend
+* insert image
+Description
+
+
+# Add a Course
+## Overview
+**User Story**
+* US019: As an admin of the website, I would like to add courses on the website so that I can keep the course pool available for users up-to-date.
+
+| Task   | Estimated Effort | Effort | Developer |
+|--------|------------------|--------|-----------|
+|Frontend| 3 | 3 | Marc |
+|Backend | 2 | 2 | Karim |
+|Testing | 2 | 2 | Sofia|
+
+
 ### XXX Service Methods
 | Method | Description | Input Parameters | Output | Exception Handling |
 |--------|-------------|------------------|--------|--------------------|

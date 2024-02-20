@@ -1,4 +1,4 @@
-# Create User Account Feature
+# Create User Account
 
 ## Overview
 **User Story**

@@ -37,8 +37,20 @@
 | `testExample()` | Tests xyz |
 
 ## Frontend
-* insert image
-Description
+### Sign Up Landing Page
+![image](https://github.com/Emilien-T/CourseChamp/assets/97850880/32943de4-a47c-4c79-ba58-a88c428dbb56)
+
+The user is greeted by a welcome page with buttons that redirected them to pages for creating a student account and creating an admin account.
+
+### Sign up for a Student Account
+![image](https://github.com/Emilien-T/CourseChamp/assets/97850880/d49e5bad-b7f3-4e27-937d-86ee31f2e8fd)
+
+The user enters their information into the corresponding fields to create an account. They input their email, username, password, and their major. Any error/success messages are displayed beneath the sign up button.
+
+### Sign up for a Admin Account
+![image](https://github.com/Emilien-T/CourseChamp/assets/97850880/ebeedbed-a0a2-42b6-b8a8-06ad68e8eaa0)
+
+The user enters their information into the corresponding fields to create an account. They input their email, username, and password. Any error/success messages are displayed beneath the sign up button.
 
 # Log in to Existing User Account
 ## Overview

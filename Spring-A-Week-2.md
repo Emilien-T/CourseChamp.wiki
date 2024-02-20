@@ -29,6 +29,8 @@
 |createStudentAccount()| Service method to store a created student in the database | 'Student student' | Returns studentRepository.save(student) | Throws HttpStatus.CONFLICT, "Another account with this email already exists" | 
 |loginIntoStudent() | Service method to verify that email and password match | 'String email', 'String password' | Returns null | Throws _CourseChampException_ if login fails. |
 
+## Testing
+
 ### Create User Service Tests 
 | Test | Description  |
 |------|--------------|
@@ -54,6 +56,7 @@ Description
 |--------|-------------|------------------|--------|--------------------|
 | `example()` |  | `String firstName`, `String lastName`, etc | 'Something' object with input attributes. | Throws 'XXX' with XXX.BAD_REQUEST if input is invalid. |
 
+## Testing
 ### XXX Service Tests 
 | Test | Description  |
 |------|--------------|
@@ -75,12 +78,13 @@ Description
 |Backend | 2 | 2 | Karim |
 |Testing | 2 | 2 | Sofia|
 
-
+## Backend
 ### XXX Service Methods
 | Method | Description | Input Parameters | Output | Exception Handling |
 |--------|-------------|------------------|--------|--------------------|
 | `example()` |  | `String firstName`, `String lastName`, etc | 'Something' object with input attributes. | Throws 'XXX' with XXX.BAD_REQUEST if input is invalid. |
 
+## Testing
 ### XXX Service Tests 
 | Test | Description  |
 |------|--------------|

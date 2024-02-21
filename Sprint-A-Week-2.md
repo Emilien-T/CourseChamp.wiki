@@ -120,5 +120,7 @@ Below the "Log In" button, there is a text link that states "Don't have an accou
 | `testExample()` | Tests xyz |
 
 ## Frontend
-* insert image
-Description
+<img width="1633" alt="Screenshot 2024-02-20 at 8 55 55 PM" src="https://github.com/Emilien-T/CourseChamp/assets/35665579/e4f616ea-85bb-4b0c-bb6e-4d6624f27cca">
+The image presents a web interface for creating a new course, with a simple and modern aesthetic, utilizing a calm palette of light green and grey. Positioned prominently in the center of the page is a form titled "Create A Course." To the right, there are headings for "Course Department:", "Course Number:", and "Course Overview:", each followed by a corresponding text box where users can input the relevant information.
+
+Beneath these input fields, there is a green "Submit" button, adorned with a rightward-facing arrow, indicating the action to finalize the course creation. In the top right corner, there's a link labeled "Back To Course," implying a navigation option to return to the previous page or course view. The overall layout is clean, with plenty of white space to ensure an uncluttered and user-friendly experience.

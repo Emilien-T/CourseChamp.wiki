@@ -97,10 +97,15 @@ Below the "Log In" button, there is a text link that states "Don't have an accou
 |Testing | 2 | 2 | Sofia|
 
 ## Backend
-### XXX Service Methods
-| Method | Description | Input Parameters | Output | Exception Handling |
-|--------|-------------|------------------|--------|--------------------|
-| `example()` |  | `String firstName`, `String lastName`, etc | 'Something' object with input attributes. | Throws 'XXX' with XXX.BAD_REQUEST if input is invalid. |
+### Course Service Methods
+| Method             | Description                                                                                                  | Input Parameters                                  | Output                    | Exception Handling                                       |
+|--------------------|--------------------------------------------------------------------------------------------------------------|---------------------------------------------------|---------------------------|-----------------------------------------------------------|
+| `getAllCourses`    | Service method to fetch all existing courses in the database.                                                | None                                              | `Iterable<Course>`        | Throws `CourseChampException` with `HttpStatus.NOT_FOUND` if no courses exist.         |
+| `getCourseByCode`  | Service method to fetch an existing course with a specific course code from the database.                    | `String courseCode`                               | `Course`                  | Throws `CourseChampException` with `HttpStatus.NOT_FOUND` if the course does not exist. |
+| `createCourse`     | Service method to store a created course in the database.                                                    | `Course course`                                   | `Course`                  | Throws `CourseChampException` with `HttpStatus.CONFLICT` if a course with the same code already exists. |
+| `verifyCourse`     | Service method to verify if a course exists based on its department and course number.                       | `String department`, `int courseNumber`           | `Course`                  | Throws `CourseChampException` with `HttpStatus.NOT_FOUND` if the course does not exist. |
+
+
 
 
 ## Testing

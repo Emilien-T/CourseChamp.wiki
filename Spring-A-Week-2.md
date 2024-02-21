@@ -65,18 +65,21 @@ The user enters their information into the corresponding fields to create an acc
 
 
 ## Backend
-### Login Service Methods
+### Login User Service Methods
 | Method            | Description                                            | Input Parameters                       | Output         | Exception Handling                                   |
 |-------------------|--------------------------------------------------------|----------------------------------------|----------------|------------------------------------------------------|
 | `loginIntoAdmin`  | Service method to verify that email and password match | `String email`, `String password`      | Admin object   | Throws `CourseChampException` if login fails.        |
-| `loginIntoStudent`| Service method to verify that email and password match | `String email`, `String password`      | Student object | Throws `CourseChampException
+| `loginIntoStudent`| Service method to verify that email and password match | `String email`, `String password`      | Student object | Throws `CourseChampException` |
 
 
 ## Testing
-### XXX Service Tests 
-| Test | Description  |
-|------|--------------|
-| `testExample()` | Tests xyz |
+### Login User Service Tests 
+| Test               | Description                                                   |
+|--------------------|---------------------------------------------------------------|
+| `testLoginIntoStudent()` | Verifies that the provided student email and password match. |
+| `testLoginIntoAdmin()` | Ensures that the provided admin email and password are correct. |
+
+
 
 
 ## Frontend

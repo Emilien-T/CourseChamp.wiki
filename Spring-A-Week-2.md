@@ -104,5 +104,8 @@ Description
 | `testExample()` | Tests xyz |
 
 ## Frontend
-* insert image
-Description
+![image](https://github.com/Emilien-T/CourseChamp/assets/125670903/37bc6f68-3e7a-411a-8ae2-ec21cf26cfe6)
+
+The image displays a login interface with a clean and minimalistic design, predominated by shades of green and grey. On the left side of the page, there's a login form with a heading that reads "Let's Pick Up Where We Left Off." Below the heading, there are two text fields labeled "Email:" and "Password:", each accompanied by a blank input box where users can enter their information. Underneath the input boxes, there's a "Log In" button for submitting the credentials.
+
+Below the "Log In" button, there is a text link that states "Don't have an account? Sign Up," suggesting an option for new users to create an account.

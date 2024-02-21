@@ -60,7 +60,7 @@ The user enters their information into the corresponding fields to create an acc
 | Task   | Estimated Effort | Effort | Developer |
 |--------|------------------|--------|-----------|
 |Frontend| 3 | 3 | Bilar |
-|Backend | 2 | 2 | Walid |
+|Backend | 3 | 2 | Walid |
 |Testing | 2 | 2 | Adam |
 
 

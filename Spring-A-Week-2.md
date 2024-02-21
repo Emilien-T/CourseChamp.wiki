@@ -17,7 +17,7 @@
 | getAllAdmins() |Service method to fetch all existing admins in the database| n/a | Returns all the admins from persistence layer | Throws HttpStatus.NOT_FOUND, "There are no admins in the system" if input is invalid. |
 | getAdminByEmail()|Service method to fetch an existing admin with a specific email from the database | 'String email' | Return the updated instance | Throws HttpStatus.NOT_FOUND, "Admin not found." if input is invalid. |
 | updateAdminAccount() | Service method that updates the admin's information in the database | 'Admin admin' | Throws _CourseChampException_ if admin does not exist. | createAdminAccount() | Service method to store a created admin in the database | 'Admin admin' | Return the persisted instance if successful |  Throws HttpStatus.CONFLICT, "Another account with this email already exists" if admin already exists. |
-| loginIntoAdmin() | Service method to verify that email and password match | 'String email', 'String password' | . | Throws _CourseChampException_ if login fails.|
+
 
 
 
@@ -27,7 +27,7 @@
 | getAllStudents() | Service method to fetch all existing students in the database | n/a | Returns studentRepository.findAll() | Throws HttpStatus.NOT_FOUND, "There are no students in the system" if input no students exist in the system. | 
 | getStudentByEmail() | Service method to fetch an existing student with a specific email from the database | 'String email' | Returns student | Throws HttpStatus.NOT_FOUND, "Student not found." if student does not exist |
 |createStudentAccount()| Service method to store a created student in the database | 'Student student' | Returns studentRepository.save(student) | Throws HttpStatus.CONFLICT, "Another account with this email already exists" | 
-|loginIntoStudent() | Service method to verify that email and password match | 'String email', 'String password' | Returns null | Throws _CourseChampException_ if login fails. |
+
 
 ## Testing
 
@@ -65,10 +65,12 @@ The user enters their information into the corresponding fields to create an acc
 
 
 ## Backend
-### XXX Service Methods
-| Method   | Description                                                                                                 | Input Parameters                | Output                                                | Exception Handling                                        |
-|----------|-------------------------------------------------------------------------------------------------------------|---------------------------------|-------------------------------------------------------|------------------------------------------------------------|
-| `LoginUser` | Controller Method that allows the verification of the email and password of a Student or Admin. If 'user' equals "Admin", logs in as an admin. Otherwise, logs in as a student. | `String user`, `String email`, `String password` | `AdminResponseDto` or `StudentResponseDto` object with login details. | Throws `HttpStatus.NOT_FOUND` if user is not found. Throws `HttpStatus.BAD_REQUEST` for invalid inputs. |
+### Login Service Methods
+| Method            | Description                                            | Input Parameters                       | Output         | Exception Handling                                   |
+|-------------------|--------------------------------------------------------|----------------------------------------|----------------|------------------------------------------------------|
+| `loginIntoAdmin`  | Service method to verify that email and password match | `String email`, `String password`      | Admin object   | Throws `CourseChampException` if login fails.        |
+| `loginIntoStudent`| Service method to verify that email and password match | `String email`, `String password`      | Student object | Throws `CourseChampException
+
 
 ## Testing
 ### XXX Service Tests 

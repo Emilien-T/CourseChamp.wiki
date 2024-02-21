@@ -63,11 +63,12 @@ The user enters their information into the corresponding fields to create an acc
 |Backend | 2 | 2 | Walid |
 |Testing | 2 | 2 | Adam |
 
+
 ## Backend
 ### XXX Service Methods
-| Method | Description | Input Parameters | Output | Exception Handling |
-|--------|-------------|------------------|--------|--------------------|
-| `example()` |  | `String firstName`, `String lastName`, etc | 'Something' object with input attributes. | Throws 'XXX' with XXX.BAD_REQUEST if input is invalid. |
+| Method   | Description                                                                                                 | Input Parameters                | Output                                                | Exception Handling                                        |
+|----------|-------------------------------------------------------------------------------------------------------------|---------------------------------|-------------------------------------------------------|------------------------------------------------------------|
+| `LoginUser` | Controller Method that allows the verification of the email and password of a Student or Admin. If 'user' equals "Admin", logs in as an admin. Otherwise, logs in as a student. | `String user`, `String email`, `String password` | `AdminResponseDto` or `StudentResponseDto` object with login details. | Throws `HttpStatus.NOT_FOUND` if user is not found. Throws `HttpStatus.BAD_REQUEST` for invalid inputs. |
 
 ## Testing
 ### XXX Service Tests 
@@ -75,9 +76,13 @@ The user enters their information into the corresponding fields to create an acc
 |------|--------------|
 | `testExample()` | Tests xyz |
 
+
 ## Frontend
-* insert image
-Description
+![image](https://github.com/Emilien-T/CourseChamp/assets/125670903/37bc6f68-3e7a-411a-8ae2-ec21cf26cfe6)
+
+The image displays a login interface with a clean and minimalistic design, predominated by shades of green and grey. On the left side of the page, there's a login form with a heading that reads "Let's Pick Up Where We Left Off." Below the heading, there are two text fields labeled "Email:" and "Password:", each accompanied by a blank input box where users can enter their information. Underneath the input boxes, there's a "Log In" button for submitting the credentials.
+
+Below the "Log In" button, there is a text link that states "Don't have an account? Sign Up," suggesting an option for new users to create an account.
 
 
 # Add a Course
@@ -97,6 +102,7 @@ Description
 |--------|-------------|------------------|--------|--------------------|
 | `example()` |  | `String firstName`, `String lastName`, etc | 'Something' object with input attributes. | Throws 'XXX' with XXX.BAD_REQUEST if input is invalid. |
 
+
 ## Testing
 ### XXX Service Tests 
 | Test | Description  |
@@ -104,8 +110,5 @@ Description
 | `testExample()` | Tests xyz |
 
 ## Frontend
-![image](https://github.com/Emilien-T/CourseChamp/assets/125670903/37bc6f68-3e7a-411a-8ae2-ec21cf26cfe6)
-
-The image displays a login interface with a clean and minimalistic design, predominated by shades of green and grey. On the left side of the page, there's a login form with a heading that reads "Let's Pick Up Where We Left Off." Below the heading, there are two text fields labeled "Email:" and "Password:", each accompanied by a blank input box where users can enter their information. Underneath the input boxes, there's a "Log In" button for submitting the credentials.
-
-Below the "Log In" button, there is a text link that states "Don't have an account? Sign Up," suggesting an option for new users to create an account.
+* insert image
+Description

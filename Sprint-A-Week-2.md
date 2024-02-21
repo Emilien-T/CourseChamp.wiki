@@ -132,7 +132,12 @@ Below the "Log In" button, there is a text link that states "Don't have an accou
 ### XXX Service Tests 
 | Test | Description  |
 |------|--------------|
-| `testExample()` | Tests xyz |
+| testAdminAddsNewCourse() | Verifies new course is created by admin |
+| testAttemptsToAddDuplicateCourse() | Tests if course with same course already exists|
+| testCreateIncompleteDetailsCourse() | Verifies if there are any incomplete details |
+| testInvalidCourseNumberTest() | Verifies course number is valid |
+| testInvalidDepartmentTest() | Verifies department is valid |
+
 
 ## Frontend
 * insert image

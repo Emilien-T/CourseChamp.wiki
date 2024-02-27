@@ -129,7 +129,7 @@ Below the "Log In" button, there is a text link that states "Don't have an accou
 
 
 ## Testing
-### XXX Service Tests 
+### Add a Course Service Tests 
 | Test | Description  |
 |------|--------------|
 | testAdminAddsNewCourse() | Verifies new course is created by admin |
@@ -137,8 +137,3 @@ Below the "Log In" button, there is a text link that states "Don't have an accou
 | testCreateIncompleteDetailsCourse() | Verifies if there are any incomplete details |
 | testInvalidCourseNumberTest() | Verifies course number is valid |
 | testInvalidDepartmentTest() | Verifies department is valid |
-
-
-## Frontend
-* insert image
-Description

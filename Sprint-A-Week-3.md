@@ -51,5 +51,3 @@ Description
 * Insert image
 
 Description
-
-# Meeting Minutes

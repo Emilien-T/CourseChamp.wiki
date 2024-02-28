@@ -6,9 +6,9 @@
 
 | Task   | Estimated Effort | Effort | Developer |
 |--------|------------------|--------|-----------|
-|Frontend| 2 | 1 | Emilien |
-|Backend | 3 | 1 | Marc |
-|Testing | 2 | 1 | Bilar |
+|Frontend| 2 | 2 | Emilien |
+|Backend | 3 | 3 | Marc |
+|Testing | 2 | 2 | Bilar |
 
 ## Backend
 ### View Review Service Methods
@@ -34,8 +34,8 @@ Description
 | Task   | Estimated Effort | Effort | Developer |
 |--------|------------------|--------|-----------|
 |Frontend| 2 | 2 | Walid |
-|Backend | 3 | 1 | Sofia |
-|Testing | 2 | 1 | Adam |
+|Backend | 3 | 3 | Sofia |
+|Testing | 2 | 2 | Adam |
 
 ## Backend
 ### Create Review Service Methods

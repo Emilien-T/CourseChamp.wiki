@@ -13,7 +13,8 @@
 ## Backend
 ### View Review Service Methods
 | Method         | Description | Input Parameters | Output | Exception Handling |
-|--------------|---------------------|---------------|--------|-----------------|
+|--------------|---------------------|---------------|--------|-----------------| 
+|`verifyReview()` | Finds a review | int id, int rating, String text | Returns review | "Review not found or rating and text don't match" |
 
 ## Testing
 ### Review Service Tests 
@@ -50,6 +51,9 @@ Description
 ### Create Review Service Methods
 | Method         | Description | Input Parameters | Output | Exception Handling |
 |--------------|---------------------|---------------|--------|-----------------|
+|`createReview()`| Service method to store a created review in the database | 'Review review' | Saves review in the repository | Throws HttpStatus.NOT_FOUND, "A review with this Id already exists" if a review with the same Id already exists. |
+|`getReviewById()` |Service method to fetch an existing review with a specific ID from the database | int reviewId | returns review corresponding to Id | Throws HttpStatus.NOT_FOUND, "Review not found" if a review does not exist.|
+|`findReviewsByCourseCode()` | Service method to fetch reviews in the database for a specific course code. | String courseCode | List of ReviewResponseDto containing review data | Throws HttpStatus.NOT_FOUND, "No reviews found for this course." if a review does not exist, throws HttpStatus.BAD_REQUEST "Course code cannot be null or empty" if courseCode is empty. |
 
 ## Testing
 ### Create Review Service Tests 

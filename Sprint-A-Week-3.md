@@ -31,9 +31,10 @@
 
 
 ## Frontend
-* Insert image
+![image](https://github.com/Emilien-T/CourseChamp/assets/125670903/1bc82156-d5ce-4146-89d1-fb633f6b2fba)
 
 Description
+The image showcases a sample of the review component that will be integrated into a course page on an educational website. It is designed to provide potential students with feedback from those who have previously taken the course. 
 
 # Create Reviews
 
@@ -67,6 +68,7 @@ Description
 
 
 ## Frontend
-* Insert image
+![image](https://github.com/Emilien-T/CourseChamp/assets/125670903/647c5a66-ead2-4f0e-842a-434b0cdeb072)
 
 Description
+The "Create A Review" section features a header, a numerical rating input, and a text box for comments, complemented by a submission button with an arrow icon. The interface's muted green palette emphasizes a clean and user-friendly design.

@@ -7,7 +7,7 @@
 | Task   | Estimated Effort | Effort | Developer |
 |--------|------------------|--------|-----------|
 |Frontend| 2 | 1 | Emilien |
-|Backend | 3 | 3 | Marc |
+|Backend | 3 | 1 | Marc |
 |Testing | 2 | 1 | Bilar |
 
 ## Backend
@@ -34,7 +34,7 @@ Description
 | Task   | Estimated Effort | Effort | Developer |
 |--------|------------------|--------|-----------|
 |Frontend| 2 | 2 | Walid |
-|Backend | 3 | 3 | Sofia |
+|Backend | 3 | 1 | Sofia |
 |Testing | 2 | 1 | Adam |
 
 ## Backend

@@ -16,9 +16,18 @@
 |--------------|---------------------|---------------|--------|-----------------|
 
 ## Testing
-### View Review Service Tests 
-| Test | Description  |
-|------|--------------|
+### Review Service Tests 
+| Test                                      | Description                                               |
+|-------------------------------------------|-----------------------------------------------------------|
+| `testFindReviewsByCourseCodeSuccess`      | Tests successful retrieval of reviews by course code.     |
+| `testFindReviewsByCourseCodeNotFound`     | Tests handling when no reviews are found for a course code. |
+| `testFindReviewsByCourseCodeNullCourseCode` | Tests handling of null course code input.                |
+| `testFindReviewsByCourseCodeEmptyCourseCode` | Tests handling of empty course code input.             |
+| `testGetReview`                           | Tests successful retrieval of a review by ID.             |
+| `testGetReviewNotFound`                   | Tests handling when a review is not found by ID.          |
+| `testFindReviewsByCourseCodeNull`         | Tests handling of null input in findReviewsByCourseCode.  |
+
+
 
 ## Frontend
 * Insert image
@@ -45,7 +54,11 @@ Description
 ## Testing
 ### Create Review Service Tests 
 | Test | Description  |
-|------|--------------|
+| `testCreateReview`                        | Tests successful creation of a review.                    |
+| `testCreateReviewNull`                    | Tests handling of null review input in creation.          |
+| `testCreateReviewNullCourseOffering`      | Tests handling of review creation with null course offering. |
+| `testCreateReviewNullText`                | Tests handling of review creation with null text.         |
+| `testCreateReviewNullRating`              | Tests handling of review creation with null rating.       |
 
 ## Frontend
 * Insert image

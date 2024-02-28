@@ -43,11 +43,30 @@ Location: Discord <br/>
 Attendees: Adam, Bilar, Emilien, Emma, Evan, Karim, Karl, Marc, Sofia, Walid <br/>
 Link: https://docs.google.com/document/d/1M2t2mzZBMbeLAw5vEFUg6h8rblrW-euFVXSylJ-ecjQ/edit?usp=drive_link <br/>
 
-## Meeting Minutes 06
+## Meeting Minutes 6
 Feb 11, 2024 <br/>
 4:30pm <br/>
 Location: Discord <br/>
 
 Attendees: Adam, Bilar, Emilien, Emma, Evan, Karim, Karl, Marc, Sofia, Walid <br/>
 Link: https://docs.google.com/document/d/1IOi8Ie8VyUVuqHfC_ud_CyroJYF_Jpxjr9v5AwckDZM/edit
+
+## Meeting Minutes 7
+Feb 18, 2024 <br/>
+4:30pm <br/>
+Location: Discord <br/>
+
+Attendees: Adam, Bilar, Emilien, Emma, Evan, Karim, Karl, Marc, Sofia, Walid <br/>
+Link: https://docs.google.com/document/d/1jZbl0zwRBqx1bDGbgr8x8qEHR6RZB9bI4tQiHwrI_zc/edit?usp=sharing
+
+## Meeting Minutes 8
+Feb 25, 2024 <br/>
+5:00pm <br/>
+Location: Discord <br/>
+
+Attendees: Bilar, Emilien, Emma, Evan, Karim, Karl, Marc, Sofia, Walid <br/>
+Absent: Adam
+Link: https://docs.google.com/document/d/1YY-7xGzymDRrjV1e2peUR7HnGlAhLxEwvfTG6Nj1S9M/edit?usp=sharing
+
+
 

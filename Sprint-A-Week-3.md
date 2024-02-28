@@ -53,12 +53,14 @@ Description
 
 ## Testing
 ### Create Review Service Tests 
-| Test | Description  |
+| Test                                      | Description                                               |
+|-------------------------------------------|-----------------------------------------------------------|
 | `testCreateReview`                        | Tests successful creation of a review.                    |
 | `testCreateReviewNull`                    | Tests handling of null review input in creation.          |
 | `testCreateReviewNullCourseOffering`      | Tests handling of review creation with null course offering. |
 | `testCreateReviewNullText`                | Tests handling of review creation with null text.         |
 | `testCreateReviewNullRating`              | Tests handling of review creation with null rating.       |
+
 
 ## Frontend
 * Insert image

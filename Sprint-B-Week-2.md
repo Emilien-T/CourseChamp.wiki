@@ -6,10 +6,10 @@
 
 | Task   | Estimated Effort | Effort | Developer |
 |--------|------------------|--------|-----------|
-|Frontend| 1 |  | Marc |
-|Backend | 3 |  | Evan |
-|Testing | 2 |  | Adam |
-|Gherkin | 2 |  | Bilar & Walid |
+|Frontend| 1 | 1 | Marc |
+|Backend | 3 | 1 | Evan |
+|Testing | 2 | 1 | Adam |
+|Gherkin | 2 | 2 | Bilar & Walid |
 ## Backend
 ### Update a Course Service Methods
 | Method        | Description                                                                                               | Input Parameters                                  | Output    | Exception Handling |
@@ -38,10 +38,10 @@ The Update Course component was created in the same intended theme as all other 
 
 | Task   | Estimated Effort | Effort | Developer |
 |--------|------------------|--------|-----------|
-|Frontend| 1 |  | Karim |
-|Backend | 3 |  | Karl |
-|Testing | 2 |  | Sofia |
-|Gherkin | 2 |  | Emilien |
+|Frontend| 1 | 3 | Karim |
+|Backend | 3 | 2 | Karl |
+|Testing | 2 | 2 | Sofia |
+|Gherkin | 2 | 2 | Emilien |
 
 ## Backend
 ### Delete a Course Service Methods

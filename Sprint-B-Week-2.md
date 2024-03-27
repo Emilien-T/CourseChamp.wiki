@@ -1,4 +1,4 @@
-# Edit Account
+# Update a Course 
 
 ## Overview
 **User Story**

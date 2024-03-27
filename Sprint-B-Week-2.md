@@ -57,6 +57,3 @@ The Update Course component was created in the same intended theme as all other 
 | `testSuccessfulDeletion()`              | Tests the successful deletion of a course. Verifies that the course is correctly found and then deleted from the repository. The deletion is confirmed by verifying that the repository's `deleteById` method is called once. |
 | `testDeleteNonExistingCourse()`         | Tests the scenario where an attempt is made to delete a non-existing course. It checks that a `CourseChampException` is thrown with `HttpStatus.NOT_FOUND`, and confirms the exception's message is appropriate for the context of a non-existing course. |
 | `testDeleteCourseWithPrerequisites()`   | Tests the case of attempting to delete a course that is a prerequisite for other courses. It verifies that a `CourseChampException` is thrown with `HttpStatus.BAD_REQUEST`, and the exception's message indicates the reason related to course prerequisites. |
-
-
-## Frontend

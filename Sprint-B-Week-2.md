@@ -20,6 +20,8 @@
 ### Edit Course Service Tests 
 | Test                              | Description                                                                                      |
 |-----------------------------------|--------------------------------------------------------------------------------------------------|
+|testAdminUpdatesCourse()|Admin updates course successfully|
+|testAdminAttemptsToUpdateNonExistentCourse()| Admin attempts to update a course that does not exist |
 
 
 
